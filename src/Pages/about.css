@@ -1,0 +1,225 @@
+/* ==========================================
+   ABOUT PAGE WRAPPER (FULLY SCOPED)
+========================================== */
+.about-wrapper {
+  font-family: Arial, sans-serif;
+  color: #333;
+  background: #fff;
+}
+
+/* ==========================================
+   HERO SECTION
+========================================== */
+.about-wrapper .about-hero {
+  height: 600px;
+  background: url("https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?w=1200")
+    center/cover no-repeat;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 0 20px;
+}
+
+.about-wrapper .about-title {
+  font-size: 48px;
+  color: white;
+  font-weight: bold;
+}
+
+.about-wrapper .about-title span {
+  color: #e9670a;
+}
+
+.about-wrapper .about-sub {
+  color: white;
+  font-size: 20px;
+  margin-top: 10px;
+}
+
+/* ==========================================
+   TEXT SECTION
+========================================== */
+.about-wrapper .about-section {
+  padding: 50px 20px;
+  text-align: center;
+}
+
+.about-wrapper .section-title {
+  font-size: 32px;
+  margin-bottom: 15px;
+  color: #ff914d;
+  font-weight: bold;
+}
+
+.about-wrapper .section-text {
+  font-size: 20px;
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.7;
+  color: #444;
+}
+
+/* ==========================================
+   STATS SECTION
+========================================== */
+.about-wrapper .stats-section {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  padding: 40px 20px;
+  flex-wrap: wrap;
+}
+
+.about-wrapper .stat-card {
+  background: white;
+  border: 2px solid #ff914d;
+  padding: 25px 20px;
+  border-radius: 12px;
+  text-align: center;
+  width: 210px;
+  transition: 0.3s;
+}
+
+.about-wrapper .stat-card h3 {
+  font-size: 36px;
+  color: #ff914d;
+}
+
+.about-wrapper .stat-card p {
+  color: #444;
+}
+
+.about-wrapper .stat-card:hover {
+  transform: scale(1.05);
+  background: #ff914d;
+  color: white;
+}
+
+.about-wrapper .stat-card:hover h3,
+.about-wrapper .stat-card:hover p {
+  color: white;
+}
+
+/* ==========================================
+   MAP SECTION
+========================================== */
+.about-wrapper .map-section {
+  text-align: center;
+  padding: 50px 20px;
+}
+
+.about-wrapper .map-frame {
+  width: 80%;
+  height: 400px;
+  border: 0;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(255, 145, 77, 0.3);
+}
+
+/* ==========================================
+   RESPONSIVE
+========================================== */
+@media (max-width: 768px) {
+  .about-wrapper .about-hero {
+    height: 380px;
+    padding: 0 16px;
+  }
+
+  .about-wrapper .about-title {
+    font-size: 30px;
+  }
+
+  .about-wrapper .about-sub {
+    font-size: 15px;
+    margin-top: 8px;
+  }
+
+  .about-wrapper .about-section {
+    padding: 36px 16px;
+  }
+
+  .about-wrapper .section-title {
+    font-size: 24px;
+  }
+
+  .about-wrapper .section-text {
+    font-size: 16px;
+  }
+
+  .about-wrapper .stats-section {
+    gap: 16px;
+    padding: 28px 16px;
+  }
+
+  .about-wrapper .stat-card {
+    width: 145px;
+    padding: 18px 12px;
+  }
+
+  .about-wrapper .stat-card h3 {
+    font-size: 28px;
+  }
+
+  .about-wrapper .map-frame {
+    width: 95%;
+    height: 250px;
+  }
+
+  .about-wrapper .map-section {
+    padding: 32px 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .about-wrapper .about-hero {
+    height: 300px;
+  }
+
+  .about-wrapper .about-title {
+    font-size: 24px;
+  }
+
+  .about-wrapper .about-sub {
+    font-size: 14px;
+  }
+
+  .about-wrapper .section-title {
+    font-size: 20px;
+  }
+
+  .about-wrapper .section-text {
+    font-size: 15px;
+  }
+
+  .about-wrapper .stats-section {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    padding: 20px 16px;
+  }
+
+  .about-wrapper .stat-card {
+    width: 100%;
+    max-width: 280px;
+  }
+
+  .about-wrapper .map-frame {
+    height: 220px;
+  }
+}
+
+@media (max-width: 360px) {
+  .about-wrapper .about-title {
+    font-size: 20px;
+  }
+
+  .about-wrapper .section-text {
+    font-size: 14px;
+  }
+}
+
+
+
+

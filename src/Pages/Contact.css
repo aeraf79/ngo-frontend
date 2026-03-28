@@ -1,0 +1,381 @@
+/* ================================
+   CONTACT PAGE WRAPPER (NAMESPACE)
+================================ */
+.contact-wrapper * {
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+
+
+/* ================================
+   COVER BANNER
+================================ */
+.contact-wrapper .contact-cover {
+  height: 550px;
+  background: url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?w=1200")
+    center bottom / cover no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+
+/* ================================
+   HEADING
+================================ */
+.contact-wrapper .contact-heading {
+  font-size: 36px;
+  margin: 30px 0 15px;
+  text-align: center;
+  font-weight: 700;
+  color: #ff914d;
+}
+
+
+
+/* ================================
+   MAIN CONTACT FORM CARD
+================================ */
+.contact-wrapper .contact-form {
+  max-width: 650px;
+  margin: 0 auto;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 6px 30px rgba(0, 0, 0, 0.12);
+  padding: 10px 0; /* small top/bottom padding */
+}
+
+
+
+/* FORM INSIDE CARD */
+.contact-wrapper .contact-form form {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  padding: 25px; /* FIX: reduced from 35 → prevents right-side overflow */
+}
+
+
+
+/* ================================
+   LABELS
+================================ */
+.contact-wrapper .contact-form label {
+  font-weight: 600;
+  margin: 12px 0 6px;
+  color: #333;
+  font-size: 16px;
+}
+
+
+
+/* ================================
+   INPUT FIELDS
+================================ */
+.contact-wrapper .contact-form input,
+.contact-wrapper .contact-form textarea {
+  width: 100%; /* FIX: now fits centered correctly */
+  padding: 14px;
+  margin-bottom: 18px;
+  border: 1px solid #d3d3d3;
+  border-radius: 10px;
+  font-size: 17px;
+  background: #fafafa;
+  transition: 0.25s ease;
+}
+
+
+
+/* FOCUS EFFECT */
+.contact-wrapper .contact-form input:focus,
+.contact-wrapper .contact-form textarea:focus {
+  border-color: #ff914d;
+  outline: none;
+  background: #fff;
+  box-shadow: 0 0 5px rgba(255, 145, 77, 0.5);
+}
+
+
+
+/* TEXTAREA SIZE */
+.contact-wrapper .contact-form textarea {
+  min-height: 140px;
+  resize: vertical;
+}
+
+
+
+/* ================================
+   BUTTON
+================================ */
+.contact-wrapper .contact-form button {
+  background-color: #ff914d;
+  border: none;
+  color: white;
+  padding: 15px;
+  width: 100%;
+  font-size: 20px;
+  cursor: pointer;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.contact-wrapper .contact-form button:hover {
+  background-color: #ff7b22;
+}
+
+
+
+/* SUCCESS MESSAGE */
+.contact-wrapper .success-msg {
+  background: #d4ffd4;
+  color: #0f7b0f;
+  padding: 12px 18px;
+  border-radius: 8px;
+  margin: 20px;
+  font-weight: bold;
+  text-align: center;
+}
+
+
+
+/* ================================
+   CONTACT INFO
+================================ */
+.contact-wrapper .contact-info {
+  text-align: center;
+  padding: 25px 20px;
+  font-size: 18px;
+  color: #444;
+}
+
+
+
+/* ================================
+   FAQ CONTAINER
+================================ */
+.contact-wrapper .faq-container {
+  max-width: 750px;
+  margin: 25px auto 40px;
+  padding: 15px;
+}
+
+.contact-wrapper .faq-container details {
+  margin-bottom: 14px;
+  background: #fff7ee;
+  padding: 15px 18px;
+  border-radius: 10px;
+  border: 1px solid #ffdab8;
+}
+
+.contact-wrapper .faq-container summary {
+  font-size: 17px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+
+
+/* ================================
+   CHATBOT BUTTON + BOX
+================================ */
+.contact-wrapper .chatbot-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  z-index: 2000;
+}
+
+.contact-wrapper .chatbot-button {
+  background: #ff914d;
+  color: #fff;
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  font-size: 26px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.3);
+  transition: 0.3s;
+}
+
+.contact-wrapper .chatbot-button:hover {
+  transform: scale(1.1);
+}
+
+.contact-wrapper .chatbot-box {
+  width: 320px;
+  height: 420px;
+  background: white;
+  border-radius: 15px;
+  position: absolute;
+  bottom: 70px;
+  right: 0;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  display: none;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.contact-wrapper .chatbot-box.show {
+  display: flex;
+}
+
+.contact-wrapper .chatbot-header {
+  background: #ff914d;
+  padding: 12px;
+  text-align: center;
+  color: white;
+  font-weight: bold;
+}
+
+.contact-wrapper .chatbot-messages {
+  flex: 1;
+  padding: 10px;
+  overflow-y: auto;
+}
+
+.contact-wrapper .bot-msg {
+  background: #ffe0cc;
+  padding: 8px 12px;
+  border-radius: 8px;
+  max-width: 80%;
+}
+
+.contact-wrapper .chatbot-input-area {
+  padding: 10px;
+  display: flex;
+  gap: 8px;
+  border-top: 1px solid #ddd;
+}
+
+.contact-wrapper .chatbot-input-area input {
+  flex: 1;
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+.contact-wrapper .chatbot-input-area button {
+  background: #ff914d;
+  border: none;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+/* ================================
+   MOBILE RESPONSIVE
+================================ */
+@media (max-width: 768px) {
+  .contact-wrapper .contact-cover {
+    height: 320px;
+  }
+
+  .contact-wrapper .contact-heading {
+    font-size: 26px;
+    margin: 22px 0 12px;
+  }
+
+  .contact-wrapper .contact-form {
+    margin: 0 16px;
+    border-radius: 14px;
+  }
+
+  .contact-wrapper .contact-form form {
+    padding: 18px;
+  }
+
+  .contact-wrapper .contact-form input,
+  .contact-wrapper .contact-form textarea {
+    font-size: 15px;
+    padding: 12px;
+  }
+
+  .contact-wrapper .contact-form button {
+    font-size: 17px;
+    padding: 13px;
+  }
+
+  .contact-wrapper .contact-info {
+    font-size: 15px;
+    padding: 18px 16px;
+  }
+
+  .contact-wrapper .faq-container {
+    margin: 18px 16px 28px;
+    padding: 10px;
+  }
+
+  .contact-wrapper .faq-container summary {
+    font-size: 15px;
+  }
+
+  /* Chatbot box fits screen */
+  .contact-wrapper .chatbot-box {
+    width: calc(100vw - 32px);
+    right: 0;
+    left: 16px;
+    height: 380px;
+  }
+}
+
+@media (max-width: 480px) {
+  .contact-wrapper .contact-cover {
+    height: 240px;
+  }
+
+  .contact-wrapper .contact-heading {
+    font-size: 22px;
+  }
+
+  .contact-wrapper .contact-form {
+    margin: 0 10px;
+  }
+
+  .contact-wrapper .contact-form form {
+    padding: 14px;
+  }
+
+  .contact-wrapper .contact-form label {
+    font-size: 14px;
+  }
+
+  .contact-wrapper .contact-form input,
+  .contact-wrapper .contact-form textarea {
+    font-size: 14px;
+    padding: 11px;
+    margin-bottom: 14px;
+  }
+
+  .contact-wrapper .contact-form button {
+    font-size: 16px;
+    padding: 12px;
+  }
+
+  .contact-wrapper .contact-info {
+    font-size: 14px;
+    padding: 14px 12px;
+  }
+
+  .contact-wrapper .chatbot-button {
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+    bottom: 14px;
+    right: 14px;
+  }
+
+  .contact-wrapper .chatbot-box {
+    bottom: 68px;
+    left: 10px;
+    width: calc(100vw - 20px);
+    height: 360px;
+  }
+}
